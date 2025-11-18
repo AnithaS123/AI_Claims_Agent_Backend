@@ -180,3 +180,8 @@ qdrant/.qdrant/
 
 # Env files
 *.env
+
+#env for python
+backend/insurance-env/
+qdrant/qudrant-env/
+insurance-env/
